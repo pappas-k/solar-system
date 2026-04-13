@@ -314,7 +314,7 @@ anim = FuncAnimation(
 )
 
 plt.tight_layout()
-anim.save('solar-system-orbits.gif', writer='pillow', fps=15, dpi=80)
+# anim.save('solar-system-orbits.gif', writer='pillow', fps=15, dpi=80)
 # plt.savefig('solar-system-orbits.png', dpi=150, bbox_inches='tight',
 #             facecolor=fig.get_facecolor())
 plt.show()
